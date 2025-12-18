@@ -1,0 +1,7 @@
+{
+  "name": "Acoustic Pod Breathwork Session",
+  "description": "A 5-minute guided breathwork session designed for acoustic pods, using real-time conversational AI to guide you through relaxation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
